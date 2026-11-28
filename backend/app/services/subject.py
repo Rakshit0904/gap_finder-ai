@@ -50,7 +50,7 @@ class SubjectService:
             .order_by(Subject.created_at.desc())
         )
         return list(result.scalars().all()) 
-    async def update_subject(
+    async def update_subject( 
         self,
         user_id: uuid.UUID,
         subject_id: uuid.UUID,
